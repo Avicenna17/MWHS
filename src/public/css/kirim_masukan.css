@@ -1,0 +1,55 @@
+/* Styles for the Kirim Masukan (feedback) page */
+
+.kirim-feedback-form {
+  color: #2e2e2e; /* general font color inside the form */
+  font-size: 16px;
+}
+.section-title h2 {
+  color: #185a9d; /* page heading uses brand accent */
+  font-weight: 700;
+}
+.kirim-feedback-form .form-label {
+  color: #185a9d; /* labels use the brand accent */
+  font-weight: 600;
+}
+.kirim-feedback-form .form-control {
+  border-radius: 8px;
+  border: 1px solid #e6f2ee;
+  color: #2e2e2e; /* input text color */
+}
+.kirim-feedback-form .form-control::placeholder { color: #6c757d; }
+.kirim-feedback-form .btn-main {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(24,90,157,0.08);
+}
+.kirim-feedback-form .btn-main:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+/* make labels slightly larger for readability */
+.kirim-feedback-form .form-label { font-size: 0.98rem; }
+
+/* Make small screens comfortable */
+@media (max-width: 576px) {
+  .kirim-feedback-form { font-size: 15px; }
+  .kirim-feedback-form .btn-main { width: 100%; }
+}
+
+/* Title and form container visuals (moved from inline attributes) */
+.kirim-feedback-form-container .section-title h2,
+.kirim-feedback-form .section-title h2 {
+  color: #185a9d;
+  margin-top: 20px;
+}
+
+.kirim-feedback-form {
+  border-radius: 12px; /* ensure consistent rounding */
+  box-shadow: 0 8px 30px rgba(0,0,0,0.18); /* moved from inline */
+}
+

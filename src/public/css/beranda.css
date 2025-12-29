@@ -1,0 +1,114 @@
+/* Beranda (home) page styles */
+.page-offset { height: 100px; }
+
+.banner {
+  background: url('/images/banner.svg') no-repeat center center / cover;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+}
+
+@media (max-width: 991px) {
+  .page-offset { height: 80px; }
+  .banner { min-height: 60vh; padding: 30px 0; }
+}
+
+.stats-section {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  border-radius: 0;
+  padding: 2.5rem 0;
+}
+.stats-section h2 { font-size: 2.25rem; margin-bottom: 0.25rem; }
+.stats-section p { font-size: 1rem; }
+
+/* Search block */
+.search-section { border-radius: 20px; }
+.search-section .input-group { max-width: 850px; width: 100%; }
+.search-section .input-group .input-group-text {
+  background-color: #f0f2f3; border: 0; border-top-left-radius: 50px; border-bottom-left-radius: 50px;
+}
+.search-section .form-control {
+  background-color: #f0f2f3; border-radius: 0 50px 50px 0; border: 0; height: 52px; padding-left: 10px;
+}
+.search-section .btn {
+  background: linear-gradient(135deg, #43cea2, #185a9d); border: none; color: #fff; border-radius: 50px; height: 52px;
+}
+.search-section .btn:hover { background: linear-gradient(135deg,#3bb896,#164a8a); }
+
+@media (max-width: 767px) {
+  .search-section .input-group { max-width: 100%; }
+  .search-section .input-group .input-group-text { border-radius: 50px 50px 0 0; }
+  .search-section .form-control { border-radius: 0; }
+  .search-section .btn { width: 100%; margin-top: 0.5rem; border-radius: 50px; }
+}
+
+/* Feature items spacing */
+.feature-block { gap: 1rem; }
+.feature-item { min-height: 220px; }
+
+/* Features section spacing (moved from inline) */
+.features { min-height: auto; padding-top: 200px; padding-bottom: 20px; }
+
+/* Section title default min-height */
+.section-title { min-height: 80px; }
+
+/* overlap helper used to pull up search block */
+.overlap-row { margin-top: -50px; }
+
+/* search heading color */
+.search-section h5 { color: #185a9d; font-weight: 600; }
+
+/* Small utility to reduce large inline margins from original markup */
+.section.service .container { padding-top: 40px; }
+
+/* Banner specifics */
+.banner { background: url('/images/banner.svg') no-repeat center center / cover; min-height: 100vh; display:flex; align-items:center; }
+.banner .location-pin { color: #43cea2; }
+.banner .province-label { color: #2e2e2e; font-weight: 700; }
+.banner h1 { color: #185a9d; }
+.banner p { color: #2e2e2e; }
+
+/* Explore button style and interaction moved from inline attributes */
+.btn-explore {
+  background: linear-gradient(135deg,#43cea2,#185a9d);
+  border: none;
+  color: #fff;
+  transition: all 0.3s ease;
+  transform: scale(1);
+}
+.btn-explore:hover { background: linear-gradient(135deg,#3bb896,#164a8a); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(67,206,162,0.4); }
+.btn-explore:active { transform: scale(0.95); }
+
+/* pressed helper applied by JS to simulate the short scale-on-click effect */
+.btn-explore.pressed { transform: scale(0.95); }
+
+/* Feature block visuals */
+.feature-item .feature-icon i { color: #185a9d; }
+.feature-item h4 { color: #185a9d; }
+.feature-item p { color: #2e2e2e; }
+
+/* Service item card replacement for many inline styles */
+.service-item {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.service-item:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+.service-item .icon i { color: #185a9d; font-size: 40px; }
+.service-item h5 { color: #185a9d; margin-bottom: 4px; }
+.service-item p { color: #2e2e2e; font-size: 14px; }
+
+/* Search input focus styles (moved from inline onfocus/onblur handlers) */
+.search-section .form-control:focus { background-color: #fff; box-shadow: 0 0 0 2px #43cea2; outline: none; }
+
+/* Small layout helper */
+.page-offset { height: 90px; }
+s
+/* Home container with constrained width used for feature cards */
+.home-container { max-width: 1100px; margin: 60px auto; }

@@ -1,0 +1,15 @@
+2025/12/25-17:03:41.607 32 Reusing MANIFEST /usr/src/app/clients/session-bakorwil_2/Default/Local Storage/leveldb/MANIFEST-000001
+2025/12/25-17:03:42.697 32 Recovering log #15
+2025/12/25-17:03:42.751 32 Reusing old log /usr/src/app/clients/session-bakorwil_2/Default/Local Storage/leveldb/000015.log 
+2025/12/25-17:42:00.472 693 Level-0 table #19: started
+2025/12/25-17:42:00.520 693 Level-0 table #19: 16185 bytes OK
+2025/12/25-17:42:00.556 693 Delete type=0 #15
+2025/12/25-17:42:00.560 68e Compacting 4@0 + 1@1 files
+2025/12/25-17:42:00.602 68e Generated table #20@0: 175 keys, 13347 bytes
+2025/12/25-17:42:00.602 68e Compacted 4@0 + 1@1 files => 13347 bytes
+2025/12/25-17:42:00.606 68e compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/12/25-17:42:00.633 68e Delete type=2 #8
+2025/12/25-17:42:00.634 68e Delete type=2 #11
+2025/12/25-17:42:00.635 68e Delete type=2 #13
+2025/12/25-17:42:00.636 68e Delete type=2 #16
+2025/12/25-17:42:00.637 68e Delete type=2 #19

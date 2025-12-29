@@ -1,0 +1,89 @@
+    /* FAQ page styles */
+    .faq-hero {
+        background: linear-gradient(135deg,#f0f8fb,#f8fffe);
+        padding: 60px 0;
+    }
+    .faq-hero h1 {
+        color:#185a9d;
+        font-weight:700;
+        margin-bottom:0.5rem;
+    }
+    .faq-subtitle {
+        color:#4b5b6a;
+        font-size:1.125rem;
+    }
+    .faq-search .form-control {
+        /* left-rounded when paired with button */
+        border-radius: 50px 0 0 50px;
+        padding: 12px 18px;
+        box-shadow: none;
+    }
+    .faq-search .btn {
+        /* right-rounded to visually match input */
+        border-radius: 0 50px 50px 0;
+    }
+    .faq-accordion .card {
+        border-radius: 12px;
+        overflow: hidden;
+        border: 1px solid #e6f3ef;
+        margin-bottom: 0.75rem;
+        background: #fff;
+    }
+    .faq-accordion .card-header {
+        background: #fff;
+        padding: 0;
+    }
+    .faq-accordion .btn-link {
+        color: #185a9d;
+        font-weight:600;
+        text-decoration: none;
+        display: block;
+        width:100%;
+        text-align:left;
+        padding: 14px 18px;
+    }
+    .faq-accordion .btn-link:hover {
+        color: #43cea2;
+        text-decoration: none;
+    }
+    /* Collapsible behavior visuals */
+    .faq-toggle {
+        cursor: pointer;
+        width: 100%;
+        text-align: left;
+        background: transparent;
+        border: 0;
+        padding: 14px 18px;
+        font-size: 1rem;
+    }
+    .faq-toggle:focus { outline: none; }
+    .faq-toggle::after {
+        content: '\25BC';
+        float: right;
+        transition: transform 0.25s ease;
+        color: #6b7280;
+    }
+    .faq-toggle[aria-expanded="true"]::after { transform: rotate(180deg); }
+    .collapse-content { display: none; padding: 12px 18px 18px; }
+    .collapse-content.show { display: block; }
+    .btn-main-gradient {
+        background: linear-gradient(90deg,#185a9d,#43cea2);
+        color: #fff !important;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(24,90,157,0.12);
+    }
+    .btn-main-gradient:hover, .btn-main-gradient:focus {
+        color: #fff !important;
+        outline: none;
+        box-shadow: 0 6px 14px rgba(24,90,157,0.16);
+    }
+    #faqContent .card-body { background: #fff; }
+    @media (max-width:767px){
+        .faq-hero{padding:40px 0;}
+        .faq-subtitle{font-size:1rem;}
+        /* On small screens stack and keep full rounded corners */
+        .faq-search .form-control,
+        .faq-search .btn { border-radius: 50px; }
+    }

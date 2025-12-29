@@ -1,0 +1,135 @@
+/* Styles for Curhat page (extracted from resources/views/curhat.blade.php)
+   Purpose: keep page-specific styles separate from Blade templates.
+*/
+
+/* ===== BAGIAN HEADER CURHAT ===== */
+.curhat-header {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  color: #fff;
+}
+.text-main { color: #2fb893 !important; }
+.curhat-topics {
+  background-color: #ffffff;
+  border: 1px solid #e1f3ee;
+  border-radius: 20px;
+}
+.curhat-card {
+  background: #ffffff;
+  border: 1px solid #e1f3ee;
+  transition: all 0.3s ease;
+  border-radius: 20px;
+}
+.curhat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(67,206,162,0.2);
+}
+.curhat-card h5 { color: #185a9d; }
+.curhat-card p { color: #4b4b4b; }
+.btn-main-gradient {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 10px 18px;
+  transition: all 0.3s ease;
+}
+.btn-main-gradient:hover { opacity: 0.9; transform: translateY(-2px); }
+.btn-disabled { opacity: 0.65; cursor: not-allowed; }
+
+/* Icon sizing & centering for Curhat page */
+.curhat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  color: #185a9d; /* default accent color (darker) */
+}
+.curhat-icon svg { width: 64px; height: 64px; display: block; }
+
+/* topic & small icons */
+.topic-item svg,
+.curhat-topics svg.topic-icon { width: 20px; height: 20px; margin-right: 12px; flex-shrink: 0; color: #185a9d; }
+.curhat-card .icon svg { width: 48px; height: 48px; display: block; color: #185a9d; }
+
+@media (max-width: 576px) {
+  .curhat-icon svg { width: 48px; height: 48px; }
+}
+
+@media (max-width: 768px) {
+  .curhat-header h1 { font-size: 1.6rem; }
+  .curhat-card { margin-bottom: 20px; }
+}
+
+/* cleanup: icons are SVGs now; use their color via currentColor (see .topic-item svg and .curhat-card .icon svg) */
+
+/* Active state for contact buttons: change font color when clicked */
+.btn-main-gradient.active-contact {
+  color: #185a9d !important; /* accent blue */
+  font-weight: 700;
+}
+
+/* Modal sizing & compact buttons for chat-init modal */
+.modal-dialog.modal-sm { max-width: 480px; }
+.modal-content .form-control { padding: 8px 10px; font-size: 0.95rem; }
+.modal-footer .btn { padding: 6px 10px; font-size: 0.9rem; border-radius: 8px; }
+.modal-title { font-size: 1.05rem; }
+
+/* Specific styles for the chat-init modal to tidy form typography and controls */
+#chatInitModal .modal-title { font-size: 1rem; font-weight: 600; color: #185a9d; }
+#chatInitModal .modal-body .form-label { font-size: 0.95rem; color: #2e2e2e; margin-bottom: 6px; }
+#chatInitModal .modal-body .form-control { padding: 8px 10px; font-size: 0.95rem; border-radius: 8px; }
+#chatInitModal .modal-body textarea.form-control { min-height: 90px; resize: vertical; }
+#chatInitModal .modal-footer { padding: 12px; }
+#chatInitModal .modal-footer .btn { padding: 6px 10px; font-size: 0.9rem; border-radius: 8px; }
+
+/* Make the primary button slightly more prominent but compact */
+#chatInitModal .modal-footer .btn-primary { background: linear-gradient(135deg, #43cea2, #185a9d); border: none; }
+
+@media (max-width: 576px) {
+  #chatInitModal .modal-dialog.modal-sm { max-width: 92%; margin: 0 16px; }
+  #chatInitModal .modal-body .form-control { font-size: 0.95rem; padding: 10px; }
+  #chatInitModal .modal-footer .btn { width: 48%; }
+}
+
+/* Slightly lower the chat-init modal so it isn't too close to the top */
+#chatInitModal.modal .modal-dialog.modal-dialog-centered {
+  display: flex !important;
+  align-items: flex-start !important;
+  padding-top: 28px; /* visual offset from top */
+}
+
+@media (max-width: 576px) {
+  #chatInitModal.modal .modal-dialog.modal-dialog-centered { padding-top: 14px; }
+}
+
+/* Restore-ticket button styling */
+.restore-ticket-btn {
+  background: #185a9d;
+  border-color: #185a9d;
+  color: #fff;
+  padding: .08rem .32rem; /* tighter */
+  font-size: .72rem; /* smaller text */
+  height: 30px; /* compact */
+  line-height: 1;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none;
+  border: 1px solid #185a9d;
+}
+.restore-ticket-btn:hover { opacity: 0.95; }
+
+@media (max-width: 576px) {
+  .restore-ticket-btn { padding: .1rem .28rem; font-size: .7rem; height: 30px; }
+}
+
+/* make the input height match the compact button so they align nicely */
+#restore-ticket-input { height: 30px; padding: .28rem .5rem; }
+@media (max-width: 576px) { #restore-ticket-input { height: 30px; padding: .25rem .45rem; } }
+
+/* Grouped appearance: remove double border and align corners so input+button look like one control */
+.restore-ticket-group .form-control { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.restore-ticket-group .restore-ticket-btn { border-top-left-radius: 0; border-bottom-left-radius: 0; border-left: none; }
+.restore-ticket-group { gap: 6px; }

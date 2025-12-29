@@ -1,0 +1,33 @@
+.DS_Store
+.env
+docker-compose.yml
+mysql/data
+mysql/log
+postgresql/data
+
+# Laravel
+/vendor/
+.env
+.env.*.backup
+
+# Node
+/node_modules/
+bot/node_modules/
+
+# Chromium binaries
+*.dll
+*.exe
+**/.local-chromium/
+
+# Storage & logs
+/storage/*
+!storage/.gitignore
+
+# Others
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Ignore BOT node modules & chromium
+bot/node_modules/
+bot/**/.local-chromium/
